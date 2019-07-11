@@ -1,6 +1,6 @@
 # Sponsor
 
-[https://www.teu.ac.jp/english/index.html Tokyo University of Technology] - server sponsor
+[Tokyo University of Technology](https://www.teu.ac.jp/english/index.html) - server sponsor
 
 # Introduction
 
